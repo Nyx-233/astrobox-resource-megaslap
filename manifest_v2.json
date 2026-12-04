@@ -18,7 +18,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=NqMr4OotVZEmQ2Dxt6sR%2BHOooj09g4fxN1ZlZcXdk0rH2NINzXC6nVwaqZb%2Fiszb&busi_data=eyJncm91cENvZGUiOiIyNDYwMTMwMjciLCJ0b2tlbiI6InZia1dZSk94ckZMS1hCTldDTitFaTlsU0h3aXRBbGpIOUJsZ0lHOXVGaXJBd0VlcWErWWJTZmhVOWJCNDVZbzIiLCJ1aW4iOiIyMTcxNjkyNTgwIn0%3D&data=tfDVheJNtk4MB3FKJ6kH3dj9bDcP8gaLJP1lDBBAHc80kzRRQt-qdBzH8WZp-pZohatjqOuvdFL4Ulnvg81mJw&svctype=4&tempid=h5_group_info",
+      "icon": "chat-centered-dots"
+    }
+  ],
   "downloads": {
     "xmb10p": {
       "version": "26.12.04",
